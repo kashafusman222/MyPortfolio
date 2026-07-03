@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kashaf — Frontend Developer</title>
+<meta name="description" content="Portfolio of Kashaf, a frontend developer and BSCS student specializing in responsive, user-friendly web experiences." />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Film-strip top bar -->
+<div class="filmstrip" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="marquee" id="marquee">
+  <div class="marquee__inner">
+    <a href="#top" class="marquee__brand">KASHAF</a>
+
+    <nav class="marquee__nav" id="primary-nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="marquee__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__ticket">
+      <p class="eyebrow">Frontend Developer</p>
+      <h1 class="hero__title">
+        Kashaf <span class="hero__title-last">Usman</span>
+      </h1>
+      <p class="hero__role">Building responsive, user-friendly web experiences</p>
+      <p class="hero__desc">
+        BS Computer Science student at the University of Sindh, building clean,
+        accessible interfaces with HTML, CSS and JavaScript &mdash; and looking
+        for a frontend internship to bring that work into the real world.
+      </p>
+      <div class="hero__actions">
+        <a href="#work" class="btn btn--gold">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+      </div>
+      <div class="hero__socials">
+        <a href="https://linkedin.com/in/kashaf-khokhar" target="_blank" rel="noopener">LinkedIn</a>
+        <span class="dot">&bull;</span>
+        <a href="https://github.com/kashafusman222" target="_blank" rel="noopener">GitHub</a>
+        <span class="dot">&bull;</span>
+        <a href="mailto:kashafkhokhar367@gmail.com" id="emailLink">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="reel-divider" aria-hidden="true"></div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <h2 class="section__title reveal">About Me</h2>
+    <div class="about__grid">
+      <p class="about__text reveal">
+       Hello! I'm Kashaf, a Computer Science student with a passion for frontend development.
+        I enjoy designing responsive and visually appealing websites that provide a great user experience.
+         I'm continuously learning new technologies and improving my web development skills through personal projects.
+          I'm currently looking for an internship where I can apply what I've learned, work alongside a 
+          real engineering team, and keep growing as a developer. 
+      </p>
+      <ul class="about__facts reveal">
+        <li><span>Location</span>Sindh, Pakistan</li>
+        <li><span>Studying</span>BSCS &mdash; University of Sindh</li>
+        <li><span>Graduating</span>2027</li>
+        <li><span>Languages</span>English, Urdu, Sindhi</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="reel-divider" aria-hidden="true"></div>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <h2 class="section__title reveal">Skills &amp; Tools</h2>
+
+    <div class="skills__grid">
+      <div class="skills__card reveal">
+        <h3>Programming Languages</h3>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">C</span>
+        </div>
+      </div>
+
+      <div class="skills__card reveal">
+        <h3>Frontend Craft</h3>
+        <div class="tags">
+          <span class="tag">Responsive Design</span>
+          <span class="tag">Flexbox</span>
+          <span class="tag">CSS Grid</span>
+          <span class="tag">DOM Manipulation</span>
+          <span class="tag">UI Design</span>
+          <span class="tag">Cross-Browser Compatibility</span>
+          <span class="tag">Debugging</span>
+        </div>
+      </div>
+
+      <div class="skills__card reveal">
+        <h3>Tools &amp; Tech Skills</h3>
+        <div class="tags">
+          <span class="tag">VS Code</span>
+          <span class="tag">Git &amp; GitHub</span>
+          <span class="tag">DBMS(MySQL)</span>
+          <span class="tag">Microsoft Office</span>
+        </div>
+      </div>
+
+      <div class="skills__card reveal">
+        <h3>Soft Skills</h3>
+        <div class="tags">
+          <span class="tag">Creativity</span>
+          <span class="tag">Adaptability</span>
+          <span class="tag">Time Management</span>
+          <span class="tag">Teamwork</span>
+          <span class="tag">Willingness to Learn</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="reel-divider" aria-hidden="true"></div>
+
+  <!-- FEATURED PROJECT -->
+  <section class="section" id="work">
+    <h2 class="section__title reveal">Projects</h2>
+
+    <article class="ticket reveal">
+      <div class="ticket__stub">
+        <p class="ticket__label">Project</p>
+        <p class="ticket__num">01</p>
+      </div>
+      <div class="ticket__body">
+        <h3 class="ticket__title">VelvetRewind</h3>
+        <p class="ticket__tagline">A movie recommendation site for 90s &amp; 2000s romantic comedies</p>
+        <p class="ticket__desc">
+          Designed and developed a responsive movie recommendation website
+          focused on feel-good romantic comedies from the 90s and 2000s.
+          Built a clean, visually appealing interface so users can browse and
+          rediscover classic comfort movies, with interactive components and
+          layouts that hold up across devices.
+        </p>
+        <div class="tags">
+          <span class="tag tag--outline">Responsive Layout</span>
+          <span class="tag tag--outline">UI Design</span>
+          <span class="tag tag--outline">Interactive Components</span>
+        </div>
+        <div class="ticket__links">
+          <a href="https://kashafusman222.github.io/velvet-rewind/" rel="noopener">Live Site &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <div class="reel-divider" aria-hidden="true"></div>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <h2 class="section__title reveal">Education</h2>
+
+    <ol class="timeline">
+      <li class="timeline__item reveal">
+        <div class="timeline__year">2023 &ndash; 2027</div>
+        <div class="timeline__content">
+          <h3>Bachelor of Science in Computer Science</h3>
+          <p>University of Sindh &mdash; Expected Graduation 2027</p>
+        </div>
+      </li>
+      <li class="timeline__item reveal">
+        <div class="timeline__year">2020</div>
+        <div class="timeline__content">
+          <h3>Higher Secondary School Certificate</h3>
+          <p>Pre-Medical &mdash; Grade A</p>
+        </div>
+      </li>
+      <li class="timeline__item reveal">
+        <div class="timeline__year">2018</div>
+        <div class="timeline__content">
+          <h3>Secondary School Certificate</h3>
+          <p>Matriculation &mdash; Grade A</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <div class="reel-divider" aria-hidden="true"></div>
+
+  <!-- CONTACT -->
+  <section class="section section--contact" id="contact">
+    <h2 class="section__title reveal">Contact</h2>
+    <p class="contact__text reveal">
+      I'm actively looking for a frontend development internship. If you think
+      I'd be a good fit for your team, I'd love to hear from you.
+    </p>
+
+    <div class="contact__row reveal">
+      <a href="mailto:kashafkhokhar367@gmail.com" class="btn btn--gold" id="emailBtn">
+        kashafkhokhar367@gmail.com
+      </a>
+      <button class="btn btn--ghost" id="copyEmailBtn" type="button">Copy Email</button>
+    </div>
+
+    <div class="contact__socials reveal">
+      <a href="https://linkedin.com/in/kashaf-khokhar" target="_blank" rel="noopener">linkedin.com/in/kashaf-khokhar</a>
+      <a href="https://github.com/kashafusman222" target="_blank" rel="noopener">github.com/kashafusman222</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="filmstrip" aria-hidden="true"></div>
+  <p>&copy; <span id="year"></span> Kashaf. Built with HTML, CSS &amp; JavaScript.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
